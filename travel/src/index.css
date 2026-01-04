@@ -1,0 +1,238 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+a {
+  text-decoration: none;
+}
+.bus-booking-container {
+  padding: 30px;
+  background: white;
+  min-height: 100vh;
+}
+
+.bus-booking-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #1a237e;
+  font-weight: 700;
+}
+
+/* Search Form */
+.search-form {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+
+.search-form input,
+.search-form select {
+  padding: 12px 15px;
+  width: 200px;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  font-size: 16px;
+  
+}
+
+
+.search-form button {
+  padding: 12px 30px;
+  background: linear-gradient(45deg, #1a73e8, #34a853);
+  color: white;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  
+}
+
+
+
+/* Bus List */
+.bus-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.booking-card {
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+  
+}
+
+
+.booking-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+}
+
+.booking-info h3 {
+  color: #1a237e;
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.booking-info p {
+  color: #666;
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.price {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #2e7d32;
+  margin: 15px 0;
+}
+
+.booking-card button {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(45deg, #ff6f00, #ff8f00);
+  color: white;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.booking-card button:hover {
+  background: linear-gradient(45deg, #e65100, #ff6d00);
+  transform: translateY(-2px);
+}
+.summary-box {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.summary-box > div {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+  max-width: 500px;
+  width: 100%;
+}
+
+.summary-box h1 {
+  color: #1a237e;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.summary-box p {
+  font-size: 18px;
+  margin: 15px 0;
+  padding: 10px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  border-left: 5px solid #1a73e8;
+}
+
+.summary-box button {
+  width: 100%;
+  padding: 18px;
+  background: linear-gradient(45deg, #34a853, #4caf50);
+  color: white;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 20px;
+}
+.summary-box button:hover{
+  background: linear-gradient(45deg, #2e7d32, #388e3c);
+}
+
+.success-box {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.success-box > div {
+  background: white;
+  padding: 60px 40px;
+  border-radius: 25px;
+  box-shadow: 0 25px 70px rgba(0,0,0,0.15);
+  text-align: center;
+  max-width: 500px;
+  width: 100%;
+}
+
+.success-box h1 {
+  font-size: 2.5rem;
+  color: #34a853;
+  margin-bottom: 20px;
+}
+
+.success-box > div > div {
+  background: linear-gradient(135deg, #34a853, #4caf50);
+  color: white;
+  border-radius: 15px;
+  margin: 30px 0;
+}
+
+.success-box button {
+  padding: 15px 40px;
+  background: linear-gradient(45deg, #1a73e8, #34a853);
+  color: white;
+  border-radius: 50px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .search-form input, .search-form select {
+    width: 100%;
+  }
+  
+  .bus-list {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+/* Chrome, Edge, Safari */
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+  moz-appearance: textfield;
+}
